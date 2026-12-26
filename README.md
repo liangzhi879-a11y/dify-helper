@@ -2,7 +2,7 @@
 
 > 让 Claude Code 通过 MCP 工具直接在 Dify 中搭建 Agent / 工作流 / 知识库，并在 Dify 页面内通过悬浮窗实时对话调试。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Dify 1.14+](https://img.shields.io/badge/Dify-1.14+-green.svg)](https://github.com/langgenius/dify)
 
@@ -422,7 +422,7 @@ python tests/test_auth.py                  # 认证链可用（需配置 .env）
 
 ## 许可证
 
-MIT License - 详见 [LICENSE](LICENSE)
+MITNC-1.0（MIT + NO CLAUDE） - 详见 [LICENSE](LICENSE)
 
 ## 致谢
 
